@@ -32,5 +32,9 @@ Making a class a singleton can make it difficult to test its clients because itâ
 
 There are two common ways to implement singletons. Both are based on keeping the constructor private and exporting a public static member to provide access to the sole instance. A third way to implement a singleton is to declare a single-element enum. This approach may feel a bit unnatural, but **a single-element enum type is often the best way to implement a singleton.**
 
+## [Item 4: ENFORCE NONINSTANTIABILITY WITH A PRIVATE CONSTRUCTOR](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/4)
 
+Occasionally youâ€™ll want to write a class that is just a grouping of static methods and static fields. Such utility classes were not designed to be instantiated: an instance would be nonsensical. In the absence of explicit constructors, however, the compiler provides a public, parameterless default constructor. To a user, this constructor is indistinguishable from any other. It is not uncommon to see unintentionally instantiable classes in published APIs.
+
+There is, however, a simple idiom to ensure noninstantiability. A default constructor is generated only if a class contains no explicit constructors, so a class can be made noninstantiable by including a private constructor.
 
