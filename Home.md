@@ -10,7 +10,7 @@
 - The main limitation of providing only static factory methods is that classes without public or protected constructors cannot be subclassed.
 - A second shortcoming of static factory methods is that they are hard for programmers to find.
 
-## ITEM 2: CONSIDER A BUILDER WHEN FACED WITH MANY CONSTRUCTOR PARAMETERS
+## [2. CONSIDER A BUILDER WHEN FACED WITH MANY CONSTRUCTOR PARAMETERS](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/2)
 
 Static factories and constructors share a limitation: they do not scale well to large numbers of optional parameters. Luckily, there is a third alternative that combines the safety of the telescoping constructor pattern with the readability of the JavaBeans pattern. It is a form of the Builder pattern [Gamma95]. Instead of making the desired object directly, the client calls a constructor (or static factory) with all of the required parameters and gets a builder object. Then the client calls setter-like methods on the builder object to set each optional parameter of interest. Finally, the client calls a parameterless build method to generate the object, which is typically immutable. The builder is typically a static member class (Item 24) of the class it builds.
 
