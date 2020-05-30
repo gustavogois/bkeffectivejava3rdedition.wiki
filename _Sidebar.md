@@ -6,4 +6,6 @@
 
 [2. CONSIDER A BUILDER WHEN FACED WITH MANY CONSTRUCTOR PARAMETERS](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/2)
 
-[ITEM 3: ENFORCE THE SINGLETON PROPERTY WITH A PRIVATE CONSTRUCTOR OR AN ENUM TYPE](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/3)
+[3: ENFORCE THE SINGLETON PROPERTY WITH A PRIVATE CONSTRUCTOR OR AN ENUM TYPE](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/3)
+
+[4: ENFORCE NONINSTANTIABILITY WITH A PRIVATE CONSTRUCTOR](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/4)
