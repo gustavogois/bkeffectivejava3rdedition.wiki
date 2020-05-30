@@ -38,3 +38,6 @@ Occasionally you’ll want to write a class that is just a grouping of static me
 
 There is, however, a simple idiom to ensure noninstantiability. A default constructor is generated only if a class contains no explicit constructors, so a class can be made noninstantiable by including a private constructor.
 
+## [5: PREFER DEPENDENCY INJECTION TO HARDWIRING RESOURCES](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/5)
+
+In summary, do not use a singleton or static utility class to implement a class that depends on one or more underlying resources whose behavior affects that of the class, and do not have the class create these resources directly. Instead, pass the resources, or factories to create them, into the constructor (or static factory or builder). This practice, known as dependency injection, will greatly enhance the flexibility, reusability, and testability of a class.
