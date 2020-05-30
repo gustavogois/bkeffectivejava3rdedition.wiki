@@ -1,6 +1,6 @@
 # Creating and Destroying Objects
 
-## ITEM 1: CONSIDER STATIC FACTORY METHODS INSTEAD OF CONSTRUCTORS
+## [ITEM 1: CONSIDER STATIC FACTORY METHODS INSTEAD OF CONSTRUCTORS](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/1)
 
 - One advantage of static factory methods is that, unlike constructors, they have names.
 - A second advantage of static factory methods is that, unlike constructors, they are not required to create a new object each time they’re invoked.
