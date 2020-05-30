@@ -23,3 +23,14 @@ The Builder pattern is quite flexible. A single builder can be used repeatedly t
 The Builder pattern has disadvantages as well. In order to create an object, you must first create its builder. While the cost of creating this builder is unlikely to be noticeable in practice, it could be a problem in performance-critical situations. Also, the Builder pattern is more verbose than the telescoping constructor pattern, so it should be used only if there are enough parameters to make it worthwhile, say four or more. 
 
 **In summary, the Builder pattern is a good choice when designing classes whose constructors or static factories would have more than a handful of parameters, especially if many of the parameters are optional or of identical type.** Client code is much easier to read and write with builders than with telescoping constructors, and builders are much safer than JavaBeans.
+
+## [ITEM 3: ENFORCE THE SINGLETON PROPERTY WITH A PRIVATE CONSTRUCTOR OR AN ENUM TYPE](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/3)
+
+A singleton is simply a class that is instantiated exactly once [Gamma95]. 
+
+Making a class a singleton can make it difficult to test its clients because it’s impossible to substitute a mock implementation for a singleton unless it implements an interface that serves as its type.
+
+There are two common ways to implement singletons. Both are based on keeping the constructor private and exporting a public static member to provide access to the sole instance. A third way to implement a singleton is to declare a single-element enum. This approach may feel a bit unnatural, but **a single-element enum type is often the best way to implement a singleton.**
+
+
+
