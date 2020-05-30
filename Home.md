@@ -16,3 +16,7 @@ public static Boolean valueOf(boolean b) {
     return b ? Boolean.TRUE : Boolean.FALSE;
 }
 ```
+
+A class can provide its clients with static factory methods instead of, or in addition to, public constructors. Providing a static factory method instead of a public constructor has both advantages and disadvantages.
+
+**One advantage of static factory methods is that, unlike constructors, they have names.**
