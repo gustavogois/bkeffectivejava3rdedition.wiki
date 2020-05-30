@@ -1,4 +1,4 @@
-# Creating and Destroying Objects
+# [Creating and Destroying Objects](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/Creating-and-Destroying-Objects)
 
 ## [ITEM 1: CONSIDER STATIC FACTORY METHODS INSTEAD OF CONSTRUCTORS](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/1)
 
