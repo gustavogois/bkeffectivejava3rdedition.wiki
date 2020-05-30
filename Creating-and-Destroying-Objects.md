@@ -1,5 +1,3 @@
-# Creating and Destroying Objects
-
 - When and how to create them
 - when and how to avoid creating them
 - how to ensure they are destroyed in a timely manner
