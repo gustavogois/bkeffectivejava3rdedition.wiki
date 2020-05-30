@@ -9,4 +9,10 @@
 
 A class can provide a public static factory method, which is simply a static method that returns an instance of the class.
 
-Example: ```Boolean``` (the boxed primitive class for boolean)
+Example: ```Boolean``` (the boxed primitive class for boolean). This method translates a boolean primitive value into a Boolean object reference:
+
+```
+public static Boolean valueOf(boolean b) {
+    return b ? Boolean.TRUE : Boolean.FALSE;
+}
+```
