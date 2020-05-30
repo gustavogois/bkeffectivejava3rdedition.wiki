@@ -1,2 +1,1 @@
-1. saafsadfs
-2. sdfsdfsdf
+1. [Criando e destruindo objetos](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/Chapter-2.-Creating-and-Destroying-Objects)
