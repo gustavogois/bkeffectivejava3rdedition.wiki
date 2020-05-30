@@ -19,4 +19,4 @@ public static Boolean valueOf(boolean b) {
 
 A class can provide its clients with static factory methods instead of, or in addition to, public constructors. Providing a static factory method instead of a public constructor has both advantages and disadvantages.
 
-**One advantage of static factory methods is that, unlike constructors, they have names.**
+**One advantage of static factory methods is that, unlike constructors, they have names.** A static factory with a well-chosen name is easier to use and the resulting client code easier to read. For example, the constructor ```BigInteger(int, int, Random)```, which returns a ```BigInteger``` that is probably prime, would have been better expressed as a static factory method named ```BigInteger.probablePrime```. (This method was added in Java 4.)
