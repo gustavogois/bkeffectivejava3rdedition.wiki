@@ -9,3 +9,5 @@
 [3: ENFORCE THE SINGLETON PROPERTY WITH A PRIVATE CONSTRUCTOR OR AN ENUM TYPE](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/3)
 
 [4: ENFORCE NONINSTANTIABILITY WITH A PRIVATE CONSTRUCTOR](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/4)
+
+[5: PREFER DEPENDENCY INJECTION TO HARDWIRING RESOURCES](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/5)
