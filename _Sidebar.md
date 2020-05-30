@@ -5,3 +5,5 @@
 [1. Consider static factory methods instead of constructors](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/1)
 
 [2. CONSIDER A BUILDER WHEN FACED WITH MANY CONSTRUCTOR PARAMETERS](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/2)
+
+[ITEM 3: ENFORCE THE SINGLETON PROPERTY WITH A PRIVATE CONSTRUCTOR OR AN ENUM TYPE](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/3)
