@@ -11,3 +11,5 @@
 [4: ENFORCE NONINSTANTIABILITY WITH A PRIVATE CONSTRUCTOR](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/4)
 
 [5: PREFER DEPENDENCY INJECTION TO HARDWIRING RESOURCES](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/5)
+
+[6: AVOID CREATING UNNECESSARY OBJECTS](https://github.com/gustavogois/bkeffectivejava3rdedition/wiki/6)
